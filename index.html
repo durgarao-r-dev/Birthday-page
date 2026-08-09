@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday!</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Ambient background layers -->
+  <div class="sky"></div>
+  <div class="balloons" id="balloons"></div>
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- SCENE 1: Hero -->
+  <section class="scene active" id="scene-hero">
+    <div class="hero-content">
+      <p class="eyebrow">a little something for</p>
+      <h1 class="title">Happy Birthday,<br><span id="nameField" contenteditable="true" spellcheck="false">Bhavani Madam</span> 🎂</h1>
+      <p class="subtitle">Tap the name above to change it. Then let's get this party started.</p>
+      <button class="btn btn-primary" id="startBtn">Let's Celebrate 🎉</button>
+    </div>
+  </section>
+
+  <!-- SCENE 2: Cake / candles -->
+  <section class="scene" id="scene-cake">
+    <div class="cake-wrap">
+      <p class="instruction">Make a wish, then blow out every candle 🕯️</p>
+      <div class="cake" id="cake">
+        <div class="candles" id="candles"></div>
+        <div class="tier tier-top">
+          <div class="icing"></div>
+        </div>
+        <div class="tier tier-bottom">
+          <div class="icing"></div>
+          <div class="drip d1"></div>
+          <div class="drip d2"></div>
+          <div class="drip d3"></div>
+        </div>
+        <div class="plate"></div>
+      </div>
+      <p class="hint" id="candleHint">0 / 5 candles blown out</p>
+    </div>
+  </section>
+
+  <!-- SCENE 3: Reveal -->
+  <section class="scene" id="scene-reveal">
+    <div class="reveal-content">
+      <h2 class="reveal-title">🎈 Wish made, cake secured. 🎈</h2>
+
+      <!-- Swap the src below for your own photo, e.g. src="photo.jpg" placed next to index.html -->
+      <div class="photo-frame">
+       <img src="HOD.jpeg" alt="Birthday photo" id="birthdayPhoto">
+      </div>
+      <p class="reveal-message" id="revealMessage">
+        Another trip around the sun for someone who makes every year better.
+        Hope today is full of cake, laughter, and zero adulting responsibilities.
+      </p>
+      <p class="reveal-signature">Happy Birthday! ✨</p>
+      <button class="btn btn-ghost" id="replayBtn">Blow out again 🔁</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
